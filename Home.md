@@ -17,11 +17,23 @@ At lunch, Alex decides to plan the rest of the day. They jot down a quick to-do 
 
 ## Afternoon
 
-Alex spends the afternoon jumping between tasks. By the end of the day, they realize the reportstill isn’tfinished, and several emails are still sitting in the inbox. “I thought I was working hard, but I didn’t get much done,” Alex sighs, closing the laptop.
+Alex spends the afternoon jumping between tasks. By the end of the day, they realize the report still isn’t finished, and several emails are still sitting in the inbox. “I thought I was working hard, but I didn’t get much done,” Alex sighs, closing the laptop.
 
 
 ## Evening
 
 At home, Alex reflects on the day. “If I could just track how I’m spending my time, I’d know where I’m going wrong,” they think. They resolve to find a better way to manage their productivity.
 
+
+
+
+# Business Requirement
+
+We create a software that helps the User track time elapsed on activities.
+
+
+# Use Cases
+
+* UC1: Collect Tasks
+** FR1: A user shall enter a task
 
