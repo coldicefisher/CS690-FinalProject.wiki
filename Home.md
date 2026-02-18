@@ -29,16 +29,18 @@ At home, Alex reflects on the day. “If I could just track how I’m spending m
 
 # Business Requirement
 
-We create a software that helps the User track time elapsed on activities.
+The software shall help users improve their productivity by providing visibility into how they spend their time.
 
 
 # Use Cases
 
 
-* UC1: Collect tasks
-  * FR1: The user shall choose between task logging, daily summary, and statistics
-  * FR2: A user shall enter a task
-  * FR3: The application shall record the time elapsed for each event
+* UC1: Log and track tasks
+  * FR1: The system shall allow the user to select task logging, daily summary, or statistics view.
+  * FR2: The system shall allow a user to enter a task.
+  * FR3: The application shall record the start time and end time of each task.
+  * NFR1: The system shall be easy to use and require no more than 3 clicks to start tracking a task.
+  * NFR2: The system shall load in less than 2 seconds.
 
 * UC2: Display daily summary
   * FR4: The application shall display time elapsed for each event for a given day
