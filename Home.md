@@ -34,7 +34,15 @@ We create a software that helps the User track time elapsed on activities.
 
 # Use Cases
 
-* UC1: Collect Tasks
 
-  * FR1: A user shall enter a task
+* UC1: Collect tasks
+  * FR1: The user shall choose between task logging, daily summary, and statistics
+  * FR2: A user shall enter a task
+  * FR3: The application shall record the time elapsed for each event
+
+* UC2: Display daily summary
+  * FR4: The application shall display time elapsed for each event for a given day
+
+* UC3: Display average elapsed per task
+  * FR5: The application shall display average time per task per day
 
