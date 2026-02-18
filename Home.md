@@ -35,5 +35,6 @@ We create a software that helps the User track time elapsed on activities.
 # Use Cases
 
 * UC1: Collect Tasks
-** FR1: A user shall enter a task
+
+  * FR1: A user shall enter a task
 
