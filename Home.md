@@ -51,6 +51,6 @@ The software shall help users improve their productivity by providing visibility
 # Non-Functional Requirements
 
 * [NF1: The system shall be easy to use and require no more than 3 clicks to start tracking a task.](https://github.com/coldicefisher/CS690-FinalProject/issues/8)
-  * [NF2: The system shall load in less than 2 seconds.](https://github.com/coldicefisher/CS690-FinalProject/issues/9)
+* [NF2: The system shall load in less than 2 seconds.](https://github.com/coldicefisher/CS690-FinalProject/issues/9)
 
 
