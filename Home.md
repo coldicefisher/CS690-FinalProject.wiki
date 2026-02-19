@@ -36,7 +36,7 @@ The software shall help users improve their productivity by providing visibility
 
 
 * UC1: Log and track tasks
-  * FR1: The system shall allow the user to select task logging, daily summary, or statistics view.
+  * [FR1: The system shall allow the user to select task logging, daily summary, or statistics view.](../../issues/1)
   * FR2: The system shall allow a user to enter a task or select an existing task.
   * FR3: The system shall allow the user to complete the current task.
   * FR4: The application shall record the start time and end time of each task.
