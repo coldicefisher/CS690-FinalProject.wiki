@@ -44,7 +44,7 @@ The software shall help users improve their productivity by providing visibility
   * NF2: The system shall load in less than 2 seconds.
 
 * UC2: Display daily summary
-  * FR5: The application shall display time elapsed for each event for a given day
+  * FR5: The application shall display time elapsed for each event for the current day
 
 * UC3: Display average elapsed per task
   * FR6: The application shall display average time per task per day
