@@ -53,6 +53,9 @@ The software shall help users improve their productivity by providing visibility
   * [FR9: The application shall display average time per task per day.](https://github.com/coldicefisher/CS690-FinalProject/issues/7)
   * [FR10: The application shall display the tasks per day in a console table layout with chart for the aggregate of days.](https://github.com/coldicefisher/CS690-FinalProject/issues/13)
 
+* UC5: Delete tasks in history
+  * [FR11: The application shall allow a user to delete a task in history](https://github.com/coldicefisher/CS690-FinalProject/issues/14)
+  * [FR12: The application shall confirm deletion of a task in history](https://github.com/coldicefisher/CS690-FinalProject/issues/15)
 
 # Non-Functional Requirements
 
