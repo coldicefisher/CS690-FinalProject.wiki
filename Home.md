@@ -40,12 +40,18 @@ The software shall help users improve their productivity by providing visibility
   * [FR2: The system shall allow a user to enter a task or select an existing task.](https://github.com/coldicefisher/CS690-FinalProject/issues/2)
   * [FR3: The system shall allow the user to complete the current task.](https://github.com/coldicefisher/CS690-FinalProject/issues/4)
   * [FR4: The application shall record the start time and end time of each task.](https://github.com/coldicefisher/CS690-FinalProject/issues/3)
-  
-* UC2: Display daily summary
-  * [FR5: The application shall display time elapsed for each event for the current day](https://github.com/coldicefisher/CS690-FinalProject/issues/6)
 
-* UC3: Display average elapsed per task
-  * [FR6: The application shall display average time per task per day](https://github.com/coldicefisher/CS690-FinalProject/issues/7)
+* UC2: Pause/resume current task and discard task
+  * [FR5: The application shall allow the user to pause/resume the current task.](https://github.com/coldicefisher/CS690-FinalProject/issues/8)
+  * [FR6: The application shall allow the user to discard the current task.](https://github.com/coldicefisher/CS690-FinalProject/issues/9)
+
+* UC3: Display daily summary
+  * [FR7: The application shall display time elapsed for each event for the current day.](https://github.com/coldicefisher/CS690-FinalProject/issues/6)
+  * [FR8: The application shall display the tasks in a console table layout with chart.](https://github.com/coldicefisher/CS690-FinalProject/issues/6)
+
+* UC4: Display average elapsed per task
+  * [FR9: The application shall display average time per task per day.](https://github.com/coldicefisher/CS690-FinalProject/issues/7)
+  * [FR10: The application shall display the tasks per day in a console table layout with chart.](https://github.com/coldicefisher/CS690-FinalProject/issues/6)
 
 
 # Non-Functional Requirements
