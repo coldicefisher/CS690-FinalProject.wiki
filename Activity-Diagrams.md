@@ -8,6 +8,12 @@
 <img width="705" height="482" alt="UC2 Activity (1)" src="https://github.com/user-attachments/assets/b1fef027-f668-429e-a41d-df9248a20e47" />
 
 
-# UC3: View Statistics
+# UC3: View Daily Summary
 
-<img width="171" height="392" alt="UC3 Activity" src="https://github.com/user-attachments/assets/214aef07-dc8a-4e64-a73a-46d03c4f8b4e" />
+<img width="171" height="392" alt="UC3 Activity (1)" src="https://github.com/user-attachments/assets/8f36efba-f52c-4e4e-97f2-c1de85acfd63" />
+
+
+# UC4: View Statistics Aggregation
+
+<img width="171" height="392" alt="UC4 Activity" src="https://github.com/user-attachments/assets/fe8cc3e0-30f7-4c80-8988-a4732d08d256" />
+
