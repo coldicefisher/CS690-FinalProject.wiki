@@ -5,4 +5,4 @@
 
 # UC2: Pause/Restart and Discard Activity
 
-<img width="705" height="482" alt="UC2 Activity" src="https://github.com/user-attachments/assets/5b75ea82-c810-42e0-92f4-15cf847d851b" />
+<img width="705" height="482" alt="UC2 Activity (1)" src="https://github.com/user-attachments/assets/b1fef027-f668-429e-a41d-df9248a20e47" />
