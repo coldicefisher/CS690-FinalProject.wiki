@@ -18,7 +18,7 @@
 <img width="171" height="392" alt="UC4 Activity" src="https://github.com/user-attachments/assets/fe8cc3e0-30f7-4c80-8988-a4732d08d256" />
 
 
-#UC5: Delete Task
+# UC5: Delete Task
 
 <img width="345" height="570" alt="image" src="https://github.com/user-attachments/assets/e1a9e2a3-b5f1-4c1c-8561-6235230db44a" />
 
