@@ -1,3 +1,4 @@
 # Domain Model
 
-<img width="1007" height="542" alt="Domain Model" src="https://github.com/user-attachments/assets/34e42edd-7278-44ee-90d4-2e362037137c" />
+
+<img width="1011" height="542" alt="Domain Model (1)" src="https://github.com/user-attachments/assets/fa4ab43d-e442-49c3-891a-ea2e52b4468e" />
