@@ -1,6 +1,9 @@
-# Creating/Starting Tasks
+# Create, Start, and Manage Tasks
 
-<img width="955" height="597" alt="UI Mockup1" src="https://github.com/user-attachments/assets/324cc259-dde8-46e8-8153-dcd513156ebd" />
+<img width="1033" height="597" alt="UI Mockup1 1 (3)" src="https://github.com/user-attachments/assets/fa794cdf-36fb-49d8-900b-83bcaf7c0afb" />
+
+<img width="980" height="397" alt="UI Mockup1 2" src="https://github.com/user-attachments/assets/31493776-b8c7-476b-b3b9-f11ddf0c08c5" />
+
 
 
 # View Daily Summary
