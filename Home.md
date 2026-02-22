@@ -35,28 +35,29 @@ The software shall help users improve their productivity by providing visibility
 # Use Cases
 
 
-* UC1: Log and track tasks
-  * [FR1: The system shall allow the user to select task logging, daily summary, or statistics view.](https://github.com/coldicefisher/CS690-FinalProject/issues/1) HIGH priority as it is the main selection activity.
-  * [FR2: The system shall allow a user to enter a task or select an existing task.](https://github.com/coldicefisher/CS690-FinalProject/issues/2) HIGH priority as the task selection/creation is the primary purpose of the application.
-  * [FR3: The system shall allow the user to complete the current task.](https://github.com/coldicefisher/CS690-FinalProject/issues/4) HIGH priority as finishing the task officially logs the elapsed time.
-  * [FR4: The application shall record the start time and end time of each task.](https://github.com/coldicefisher/CS690-FinalProject/issues/3) HIGH priority as the task log is the primary objective of the application.
+## UC1: Log and track tasks
 
-* UC2: Pause/resume current task and discard task
-  * [FR5: The application shall allow the user to pause/resume the current task.](https://github.com/coldicefisher/CS690-FinalProject/issues/11) MEDIUM priority as the application can still operate without pausing tasks.
-  * [FR6: The application shall allow the user to discard the current task.](https://github.com/coldicefisher/CS690-FinalProject/issues/12) MEDIUM priority as discarding the current task is not essential.
+* [FR1: The system shall allow the user to select task logging, daily summary, or statistics view.](https://github.com/coldicefisher/CS690-FinalProject/issues/1) HIGH priority as it is the main selection activity.
+* [FR2: The system shall allow a user to enter a task or select an existing task.](https://github.com/coldicefisher/CS690-FinalProject/issues/2) HIGH priority as the task selection/creation is the primary purpose of the application.
+* [FR3: The system shall allow the user to complete the current task.](https://github.com/coldicefisher/CS690-FinalProject/issues/4) HIGH priority as finishing the task officially logs the elapsed time.
+* [FR4: The application shall record the start time and end time of each task.](https://github.com/coldicefisher/CS690-FinalProject/issues/3) HIGH priority as the task log is the primary objective of the application.
 
-* UC3: Display daily summary
-  * [FR7: The application shall display time elapsed for each event for the current day.](https://github.com/coldicefisher/CS690-FinalProject/issues/6) MEDIUM priority because the application can run without displaying the current day's activity.
-  * [FR8: The application shall display the tasks in a console table layout with chart for the current day.](https://github.com/coldicefisher/CS690-FinalProject/issues/10) LOW priority as the tabular format and chart is aesthetics only.
+## UC2: Pause/resume current task and discard task
+* [FR5: The application shall allow the user to pause/resume the current task.](https://github.com/coldicefisher/CS690-FinalProject/issues/11) MEDIUM priority as the application can still operate without pausing tasks.
+* [FR6: The application shall allow the user to discard the current task.](https://github.com/coldicefisher/CS690-FinalProject/issues/12) MEDIUM priority as discarding the current task is not essential.
 
-* UC4: Display average elapsed per task
-  * [FR9: The application shall display average time per task per day.](https://github.com/coldicefisher/CS690-FinalProject/issues/7) HIGH priority as the statistics of time spent per task is the primary purpose of the application.
-  * [FR10: The application shall display the tasks per day in a console table layout with chart for the aggregate of days.](https://github.com/coldicefisher/CS690-FinalProject/issues/13) LOW priority as the tabular format and chart is aesthetics only.
+## UC3: Display daily summary
+* [FR7: The application shall display time elapsed for each event for the current day.](https://github.com/coldicefisher/CS690-FinalProject/issues/6) MEDIUM priority because the application can run without displaying the current day's activity.
+* [FR8: The application shall display the tasks in a console table layout with chart for the current day.](https://github.com/coldicefisher/CS690-FinalProject/issues/10) LOW priority as the tabular format and chart is aesthetics only.
 
-* UC5: Delete tasks in history
-  * [FR11: The application shall allow a user to delete a task in history](https://github.com/coldicefisher/CS690-FinalProject/issues/14) LOW Priority as deleting tasks are not essential to the operation of the application. However, it is helpful to manage the task log to make edits.
+## UC4: Display average elapsed per task
+* [FR9: The application shall display average time per task per day.](https://github.com/coldicefisher/CS690-FinalProject/issues/7) HIGH priority as the statistics of time spent per task is the primary purpose of the application.
+* [FR10: The application shall display the tasks per day in a console table layout with chart for the aggregate of days.](https://github.com/coldicefisher/CS690-FinalProject/issues/13) LOW priority as the tabular format and chart is aesthetics only.
 
-  * [FR12: The application shall confirm deletion of a task in history](https://github.com/coldicefisher/CS690-FinalProject/issues/15) LOW priority as deletion is not necessary. The confirmation, however, should be compulsory if deletion is allowed.
+## UC5: Delete tasks in history
+* [FR11: The application shall allow a user to delete a task in history](https://github.com/coldicefisher/CS690-FinalProject/issues/14) LOW Priority as deleting tasks are not essential to the operation of the application. However, it is helpful to manage the task log to make edits.
+* [FR12: The application shall confirm deletion of a task in history](https://github.com/coldicefisher/CS690-FinalProject/issues/15) LOW priority as deletion is not necessary. The confirmation, however, should be compulsory if deletion is allowed.
+
 
 # Non-Functional Requirements
 
